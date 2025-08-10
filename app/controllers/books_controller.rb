@@ -15,6 +15,8 @@ class BooksController < ApplicationController
     @user = @book_find.user
     @book = Book.new
     @book.user = current_user
+    @book_comment = BookComment.new
+    @book_comments = @book_find.book_comments
   end
 
 def create
